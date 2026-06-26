@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BitBit - Portal de Tecnologia</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+  <!-- Estilos do portal -->
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <!-- Navbar – fixa no topo, responsiva -->
+  <nav class="navbar navbar-expand-lg navbar-bitbit fixed-top">
+    <div class="container">
+
+      <!-- Logotipo -->
+      <a class="navbar-brand" href="#">Bit<span>Bit</span></a>
+
+      <!-- Botão hambúrguer (mobile) -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMain"
+        aria-controls="navbarMain"
+        aria-expanded="false"
+        aria-label="Abrir menu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links + pesquisa -->
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">IA &amp; Machine Learning</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Gadgets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Cibersegurança</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Startups</a></li>
+        </ul>
+
+        <!-- Campo de pesquisa -->
+        <div class="d-flex align-items-center gap-2">
+          <input
+            class="form-control form-control-sm bg-transparent text-white border-secondary"
+            type="search"
+            placeholder="Pesquisar..."
+            aria-label="Pesquisar"
+          />
+          <button class="btn btn-sm btn-search" type="button">
+            <i class="bi bi-search"></i>
+          </button>
+          <!-- Botão Login abre Modal -->
+          <button
+            class="btn btn-sm btn-outline-light ms-1"
+            data-bs-toggle="modal"
+            data-bs-target="#loginModal"
+          >
+            <i class="bi bi-person-circle me-1"></i>Login
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section – destaque principal -->
+  <section class="hero-section" style="margin-top:56px;">
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="hero-badge">&#9889; MANCHETE</span>
+          <h1>
+            GPT-5 chega ao mercado e redefine<br class="d-none d-md-block"/>
+            os limites da inteligência artificial
+          </h1>
+          <p class="lead mt-3">
+            O novo modelo da OpenAI é capaz de raciocinar em múltiplos passos,
+            gerar código de produção e responder a perguntas complexas com
+            precisão inédita. Especialistas debatem impactos no mercado de trabalho.
+          </p>
+          <a href="#" class="btn btn-hero mt-2">
+            <i class="bi bi-arrow-right-circle me-2"></i>Ler mais
+          </a>
+          <p class="hero-meta">
+            <i class="bi bi-calendar3 me-1"></i>05 de Agosto de 2025
+            &nbsp;|&nbsp;
+            <i class="bi bi-person me-1"></i>Redação BitBit
+            &nbsp;|&nbsp;
+            <i class="bi bi-eye me-1"></i>48 mil visualizações
+          </p>
+        </div>
+        <div class="col-lg-5 d-none d-lg-flex justify-content-center">
+          <img
+            src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=480&q=70"
+            alt="Inteligência Artificial"
+            class="img-fluid rounded-3"
+            style="max-height:320px; object-fit:cover; opacity:.85;"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--  Corpo Principal – grid col-lg-8 / col-lg-4 -->
+  <main class="container my-5">
+    <div class="row g-4">
+
+      <!--  Coluna principal (notícias)  -->
+      <div class="col-lg-8">
+
+        <span class="section-label">Últimas notícias</span>
+        <h2 class="section-title">Destaques da Semana</h2>
+        <hr class="section-divider" />
+
+        <!-- Cards de Conteúdo – 6 notícias -->
+        <div class="row g-4">
+
+          <!-- Card 1 -->
+          <div class="col-md-6">
+            <div class="card news-card">
+              <img
+                src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=60"
+                class="card-img-top"
+                alt="Apple Vision Pro 2"
+              />
+              <div class="card-body p-3">
+                <span class="card-category">Gadgets</span>
+                <h3 class="card-title mt-1">Apple lança Vision Pro 2 com bateria dupla e preço mais acessível</h3>
+                <p class="card-text">
+                  A segunda geração do headset de realidade mista promete até 6 horas
+                  de uso contínuo e chip M4 Ultra para processamento local de IA.
+                </p>
+                <a href="#" class="btn-ler">Ler mais <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6">
+            <div class="card news-card">
+              <img
+                src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=600&q=60"
+                class="card-img-top"
+                alt="Cibersegurança"
+              />
+              <div class="card-body p-3">
+                <span class="card-category">Cibersegurança</span>
+                <h3 class="card-title mt-1">Ransomware evolui com IA e empresas correm para atualizar defesas</h3>
+                <p class="card-text">
+                  Novos ataques usam modelos de linguagem para criar phishing
+                  personalizado em escala, elevando a sofisticação das ameaças digitais.
+                </p>
+                <a href="#" class="btn-ler">Ler mais <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6">
+            <div class="card news-card">
+              <img
+                src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=60"
+                class="card-img-top"
+                alt="Robótica"
+              />
+              <div class="card-body p-3">
+                <span class="card-category">Robótica</span>
+                <h3 class="card-title mt-1">Tesla Optimus chega a 10 mil unidades e começa vendas para o público</h3>
+                <p class="card-text">
+                  O robô humanoide da Tesla já opera em fábricas da própria empresa
+                  e agora terá versão comercial para uso doméstico a partir de US$ 20 mil.
+                </p>
+                <a href="#" class="btn-ler">Ler mais <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-6">
+            <div class="card news-card">
+              <img
+                src="https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&q=60"
+                class="card-img-top"
+                alt="Blockchain"
+              />
+              <div class="card-body p-3">
+                <span class="card-category">Blockchain</span>
+                <h3 class="card-title mt-1">Bitcoin ultrapassa US$ 200 mil após aprovação de ETF institucional</h3>
+                <p class="card-text">
+                  Grandes fundos soberanos da Europa e do Oriente Médio começam a alocar
+                  em criptoativos, impulsionando novo ciclo de alta no mercado digital.
+                </p>
+                <a href="#" class="btn-ler">Ler mais <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-6">
+            <div class="card news-card">
+              <img
+                src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=60"
+                class="card-img-top"
+                alt="Startups"
+              />
+              <div class="card-body p-3">
+                <span class="card-category">Startups</span>
+                <h3 class="card-title mt-1">Startup brasileira de AgTech levanta R$ 800 milhões em Série C</h3>
+                <p class="card-text">
+                  A empresa usa satélites e IA para monitorar lavouras em tempo real,
+                  reduzindo custos com defensivos em até 35% e já atende 5 mil fazendas.
+                </p>
+                <a href="#" class="btn-ler">Ler mais <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-md-6">
+            <div class="card news-card">
+              <img
+                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=60"
+                class="card-img-top"
+                alt="Computação Quântica"
+              />
+              <div class="card-body p-3">
+                <span class="card-category">Computação Quântica</span>
+                <h3 class="card-title mt-1">Google alcança marco quântico com processador de 1.000 qubits</h3>
+                <p class="card-text">
+                  O novo chip Willow 2 resolve em segundos problemas que supercomputadores
+                  levariam décadas, abrindo caminho para aplicações em farmacêutica e logística.
+                </p>
+                <a href="#" class="btn-ler">Ler mais <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /row cards -->
+      </div><!-- /col-lg-8 -->
+
+      <!--  Sidebar (col-lg-4)  -->
+      <aside class="col-lg-4">
+
+        <!-- Notícias mais lidas -->
+        <div class="sidebar-box">
+          <h3 class="sidebar-title">Mais Lidas</h3>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex align-items-start gap-2">
+              <span class="list-rank">01</span>
+              <a href="#" class="text-decoration-none text-dark">
+                Meta anuncia óculos AR para substituir smartphones até 2028
+              </a>
+            </li>
+            <li class="list-group-item d-flex align-items-start gap-2">
+              <span class="list-rank">02</span>
+              <a href="#" class="text-decoration-none text-dark">
+                Samsung Galaxy S27 vaza com câmera de 200 MP e tela enrolável
+              </a>
+            </li>
+            <li class="list-group-item d-flex align-items-start gap-2">
+              <span class="list-rank">03</span>
+              <a href="#" class="text-decoration-none text-dark">
+                Microsoft integra Copilot diretamente no Windows 12
+              </a>
+            </li>
+            <li class="list-group-item d-flex align-items-start gap-2">
+              <span class="list-rank">04</span>
+              <a href="#" class="text-decoration-none text-dark">
+                Starlink atinge 100 Mbps de velocidade média no Brasil
+              </a>
+            </li>
+            <li class="list-group-item d-flex align-items-start gap-2">
+              <span class="list-rank">05</span>
+              <a href="#" class="text-decoration-none text-dark">
+                Regulamentação de IA na UE entra em vigor: o que muda para empresas
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Newsletter inline na sidebar -->
+        <div class="sidebar-box">
+          <h3 class="sidebar-title">Assinar Newsletter</h3>
+          <p class="text-muted" style="font-size:.85rem;">
+            Receba as melhores notícias de tecnologia direto no seu e-mail, toda manhã.
+          </p>
+          <!-- Formulário Padrão -->
+          <div class="mb-3">
+            <label for="sidebarNome" class="form-label fw-semibold" style="font-size:.85rem;">Nome</label>
+            <input
+              type="text"
+              class="form-control form-control-sm"
+              id="sidebarNome"
+              placeholder="Seu nome"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="sidebarEmail" class="form-label fw-semibold" style="font-size:.85rem;">E-mail</label>
+            <input
+              type="email"
+              class="form-control form-control-sm"
+              id="sidebarEmail"
+              placeholder="seu@email.com"
+            />
+          </div>
+          <button class="btn btn-newsletter btn-sm">
+            <i class="bi bi-envelope-check me-1"></i>Assinar Grátis
+          </button>
+        </div>
+
+        <!-- Categorias -->
+        <div class="sidebar-box">
+          <h3 class="sidebar-title">Categorias</h3>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#" class="badge bg-primary text-decoration-none fs-6 fw-normal py-2 px-3">IA &amp; ML</a>
+            <a href="#" class="badge bg-secondary text-decoration-none fs-6 fw-normal py-2 px-3">Gadgets</a>
+            <a href="#" class="badge bg-dark text-decoration-none fs-6 fw-normal py-2 px-3">Segurança</a>
+            <a href="#" class="badge bg-success text-decoration-none fs-6 fw-normal py-2 px-3">Startups</a>
+            <a href="#" class="badge bg-warning text-dark text-decoration-none fs-6 fw-normal py-2 px-3">Blockchain</a>
+            <a href="#" class="badge bg-info text-dark text-decoration-none fs-6 fw-normal py-2 px-3">Quântica</a>
+            <a href="#" class="badge bg-danger text-decoration-none fs-6 fw-normal py-2 px-3">Robótica</a>
+          </div>
+        </div>
+
+        <!-- Botão Assinar Newsletter que abre a Modal -->
+        <div class="sidebar-box text-center">
+          <i class="bi bi-bell-fill fs-2 text-warning"></i>
+          <p class="mt-2 mb-3 text-muted" style="font-size:.85rem;">
+            Prefere receber alertas personalizados? Crie sua conta!
+          </p>
+          <!-- Componente Interativo – abre Modal -->
+          <button
+            class="btn btn-primary w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#newsletterModal"
+          >
+            <i class="bi bi-star-fill me-1"></i>Assinar Newsletter Premium
+          </button>
+        </div>
+
+      </aside><!-- /sidebar -->
+
+    </div><!-- /row principal -->
+  </main>
+
+  <!-- Modal – Newsletter / Login (Formulário Padrão) -->
+  <!-- Modal Newsletter Premium -->
+  <div
+    class="modal fade"
+    id="newsletterModal"
+    tabindex="-1"
+    aria-labelledby="newsletterModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="newsletterModalLabel">
+            <i class="bi bi-envelope-heart-fill me-2" style="color:var(--tp-accent);"></i>
+            Assinar Newsletter Premium
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body p-4">
+          <p class="text-muted mb-4">
+            Junte-se a mais de <strong>120 mil leitores</strong> e receba curadoria
+            exclusiva de tecnologia toda manhã, sem spam.
+          </p>
+          <div class="mb-3">
+            <label for="modalNome" class="form-label">Nome completo</label>
+            <input type="text" class="form-control" id="modalNome" placeholder="Ex.: Maria Silva" />
+          </div>
+          <div class="mb-3">
+            <label for="modalEmail" class="form-label">E-mail</label>
+            <input type="email" class="form-control" id="modalEmail" placeholder="maria@email.com" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Preferências de conteúdo</label>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="checkIA" checked />
+              <label class="form-check-label" for="checkIA">IA &amp; Machine Learning</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="checkGadgets" />
+              <label class="form-check-label" for="checkGadgets">Gadgets &amp; Hardware</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="checkStartups" />
+              <label class="form-check-label" for="checkStartups">Startups &amp; Negócios</label>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button type="button" class="btn btn-primary px-4">
+            <i class="bi bi-check-circle me-1"></i>Confirmar Assinatura
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Login (ativado pelo botão da navbar) -->
+  <div
+    class="modal fade"
+    id="loginModal"
+    tabindex="-1"
+    aria-labelledby="loginModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">
+            <i class="bi bi-person-circle me-2" style="color:var(--tp-accent);"></i>
+            Entrar na sua conta
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">E-mail</label>
+            <input type="email" class="form-control" id="loginEmail" placeholder="seu@email.com" />
+          </div>
+          <div class="mb-3">
+            <label for="loginSenha" class="form-label">Senha</label>
+            <input type="password" class="form-control" id="loginSenha" placeholder="••••••••" />
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="lembrar" />
+              <label class="form-check-label" for="lembrar">Lembrar-me</label>
+            </div>
+            <a href="#" class="text-primary text-decoration-none" style="font-size:.85rem;">
+              Esqueci a senha
+            </a>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button type="button" class="btn btn-primary px-4">
+            <i class="bi bi-box-arrow-in-right me-1"></i>Entrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé  -- .bg-dark, links, copyright, redes sociais -->
+  <footer class="bg-dark pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4 mb-4">
+
+        <!-- Coluna: Marca -->
+        <div class="col-lg-4">
+          <p class="footer-brand mb-2">Bit<span>Bit</span></p>
+          <p style="font-size:.875rem;">
+            O portal de tecnologia mais completo do Brasil. Notícias, análises
+            e tendências do mundo digital, publicadas 24h por dia.
+          </p>
+          <div class="mt-3">
+            <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Coluna: Seções -->
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Seções</p>
+          <ul class="list-unstyled" style="line-height:2;">
+            <li><a href="#">IA &amp; ML</a></li>
+            <li><a href="#">Gadgets</a></li>
+            <li><a href="#">Segurança</a></li>
+            <li><a href="#">Startups</a></li>
+            <li><a href="#">Blockchain</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna: Empresa -->
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Empresa</p>
+          <ul class="list-unstyled" style="line-height:2;">
+            <li><a href="#">Sobre nós</a></li>
+            <li><a href="#">Redação</a></li>
+            <li><a href="#">Anuncie</a></li>
+            <li><a href="#">Carreiras</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna: Legal -->
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Legal</p>
+          <ul class="list-unstyled" style="line-height:2;">
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">LGPD</a></li>
+          </ul>
+        </div>
+
+        <!-- Coluna: Newsletter footer -->
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Newsletter</p>
+          <p style="font-size:.8rem;">Receba as notícias no seu e-mail.</p>
+          <button
+            class="btn btn-sm btn-outline-light w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#newsletterModal"
+          >
+            <i class="bi bi-envelope me-1"></i>Assinar
+          </button>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider" />
+
+      <div class="row">
+        <div class="col-12 text-center p-4 pt-2" style="font-size:.8rem;">
+          <p class="mb-0">
+            &copy; 2026 <strong style="color:#fff;">BitBit</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (inclui Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
